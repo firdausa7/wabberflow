@@ -1,4 +1,4 @@
-import { Moon, Sun, LogOut, Home, Droplet, ShoppingCart, BarChart, Settings, Users, Icon, Map, UsersIcon } from 'lucide-react';
+import { Moon, Sun, LogOut, Home, Droplet, ShoppingCart, BarChart, Settings, Users, Map, UsersIcon } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 
 import { Button } from "@/components/ui/button";

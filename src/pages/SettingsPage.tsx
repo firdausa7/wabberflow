@@ -5,10 +5,10 @@ export const SettingsPage = () => {
     return (
         <div>
             <h1>Settings</h1>
-            <form onSubmit={handleSubmit((data) => console.log(data))}>
+            <form onSubmit={handleSubmit((data: any) => console.log(data))}>
                 <input {...register('name')} />
                 <input type="submit" />
             </form>
         </div>
     );
-};// Generated comment for commit simulation
+};
